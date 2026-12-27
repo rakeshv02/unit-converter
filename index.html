@@ -88,9 +88,30 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
     }
     </script>
       <meta name="robots" content="noindex, follow">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7039091592734005" crossorigin="anonymous"></script>
+<style id="tabutility-manual-ad-style">
+  .tabutility-manual-ad{box-sizing:border-box;position:static;width:calc(100% - 32px);max-width:860px;min-height:300px;margin:32px auto;padding:12px 0 16px;border-top:1px solid #94a3b844;border-bottom:1px solid #94a3b844;text-align:center;clear:both}
+  .tabutility-manual-ad-label{display:block;margin:0 0 12px;font:12px/1.5 system-ui,sans-serif;letter-spacing:.04em;opacity:.75}
+</style>
+<style id="tabutility-top-ad-style">
+  .tabutility-top-ad{box-sizing:border-box;position:static;width:calc(100% - 32px);max-width:860px;min-height:200px;margin:24px auto 32px;padding:8px 0 12px;border-bottom:1px solid #94a3b844;text-align:center;clear:both}
+  .tabutility-top-ad .adsbygoogle{display:block;width:100%;height:150px}
+  .tabutility-top-ad .tabutility-manual-ad-label{margin-bottom:8px}
+</style>
+<!-- REVIEWED TEN ADS -->
 </head>
 <body>
 <nav><span class="brand">⚡ Tabutility</span><a href="https://tabutility.com">← All Tools</a></nav>
+<!-- TABUTILITY TOP AD START -->
+<aside id="tabutility-top-ad" class="tabutility-top-ad" aria-label="Advertisement">
+  <span class="tabutility-manual-ad-label">Advertisement</span>
+  <ins class="adsbygoogle" style="display:block;width:100%;height:150px"
+       data-ad-client="ca-pub-7039091592734005" data-ad-slot="1870807131"
+       data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+</aside>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<!-- TABUTILITY TOP AD END -->
+
 <div id="app">
   <h1>📏 Unit Converter</h1>
   <p class="subtitle">Convert length, weight, temperature, area, volume and speed instantly. All conversions shown at once.</p>
@@ -112,6 +133,22 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
     <div class="results-grid" id="resultsGrid"></div>
   </div>
 </div>
+<!-- TABUTILITY MANUAL AD START -->
+<aside id="tabutility-manual-ad" class="tabutility-manual-ad" aria-label="Advertisement">
+  <span class="tabutility-manual-ad-label">Advertisement</span>
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-7039091592734005"
+       data-ad-slot="1870807131"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+</aside>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<!-- TABUTILITY MANUAL AD END -->
+<section id="tabutility-method-note" style="max-width:640px;margin:20px auto;padding:14px 18px;box-sizing:border-box;background:#f1f5f9;color:#1a1a2e;border:1px solid #cbd5e1;border-radius:10px;font:14px/1.6 system-ui,sans-serif"><h2 style="font-size:15px;margin:0 0 6px;color:#1a1a2e">How to read these results</h2><p style="margin:0;color:#334155">Results are rounded for display. US and UK gallons differ; cups, pints, quarts and spoons here are US measures. Mach uses 343 m/s (air at about 20°C). Estimates only, not professional advice. Reviewed December 2026.</p></section>
+
 
 <div class="toast" id="toast">Copied!</div>
 
@@ -278,7 +315,7 @@ function populateUnits(){
 }
 
 function fmtNum(n){
-  if(Math.abs(n)<0.0001||Math.abs(n)>=1e10) return n.toExponential(4);
+  if((n!==0&&Math.abs(n)<0.0001)||Math.abs(n)>=1e10) return n.toExponential(4);
   const decimals=Math.abs(n)>=100?2:Math.abs(n)>=1?4:6;
   return parseFloat(n.toFixed(decimals)).toLocaleString('en-US',{maximumFractionDigits:8});
 }
@@ -352,26 +389,19 @@ convert();
 </div>
 <footer style="background:#1a1a2e;margin-top:48px;padding:28px 24px;text-align:center;font-family:'Segoe UI',system-ui,Arial,sans-serif;font-size:13px;color:#94a3b8;line-height:1.8">
 <div style="font-weight:700;color:#fff;font-size:15px">⚡ Tabutility</div>
-<div>Free, private, browser-based tools. No sign-up, no tracking.</div>
+<div>Free, browser-based tools. No sign-up. Advertising and analytics are explained in our privacy policy.</div>
 <div style="margin-top:6px"><a href="https://tabutility.com" style="color:#818cf8;font-weight:600;text-decoration:none">All Tools</a> · <a href="https://tabutility.com/blog/" style="color:#94a3b8;text-decoration:none">Blog</a> · <a href="https://tabutility.com/about/" style="color:#94a3b8;text-decoration:none">About</a> · <a href="https://tabutility.com/privacy-policy/" style="color:#94a3b8;text-decoration:none">Privacy</a> · <a href="https://tabutility.com/contact/" style="color:#94a3b8;text-decoration:none">Contact</a></div>
 <div style="margin-top:6px;color:#64748b">© 2026 Tabutility</div>
 
   <section id="seo-content" style="background:#1a1a2e;color:#e2e8f0;padding:60px 20px;margin-top:40px;border-top:1px solid #2d3748;">
     <div style="max-width:860px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;line-height:1.7;">
       <h2 style="font-size:2rem;font-weight:700;color:#f1f5f9;margin-bottom:24px;">How to Use the Unit Converter</h2>
-      <p style="margin-bottom:16px;color:#cbd5e1;">The Unit Converter handles conversions across all major measurement categories: length, weight/mass, temperature, area, volume, speed, energy, pressure, and data storage. Type a value in any field and all others update instantly.</p>
+      <p style="margin-bottom:16px;color:#cbd5e1;">The Unit Converter covers length, weight, temperature, area, volume and speed.</p>
       <p style="margin-bottom:16px;color:#cbd5e1;">Select your measurement category from the menu, enter a value in any unit, and all equivalent values display simultaneously. The converter works with both metric (SI) and imperial units, and includes less common but useful units like furlongs, stone, nautical miles, and BTUs.</p>
       <p style="margin-bottom:16px;color:#cbd5e1;">A key nuance is temperature: unlike other conversions which are simple multiplication or division, temperature conversions involve both multiplication and addition. Celsius to Fahrenheit is °F = (°C × 9/5) + 32. Kelvin to Celsius is K − 273.15. Always double-check temperature conversions as errors can be dangerous in cooking or scientific contexts.</p>
 
       <div style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:28px;margin:32px 0;">
-        <h3 style="font-size:1.2rem;font-weight:600;color:#f1f5f9;margin-bottom:16px;">📊 Worked Example</h3>
-        <p style="color:#94a3b8;margin:0 0 12px;">Common conversion examples:</p>
-        <ul style="list-style:none;padding:0;margin:0;color:#cbd5e1;">
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">100 km = <strong style="color:#34d399;">62.14 miles</strong> = <strong style="color:#34d399;">54,680 yards</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">1 kg = <strong style="color:#34d399;">2.205 lb</strong> = <strong style="color:#34d399;">35.27 oz</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">100°C = <strong style="color:#34d399;">212°F</strong> = <strong style="color:#34d399;">373.15 K</strong></li>
-          <li style="padding:6px 0;">1 litre = <strong style="color:#34d399;">1.76 UK pints</strong> = <strong style="color:#34d399;">2.11 US pints</strong></li>
-        </ul>
+        <h3 style="font-size:1.2rem;font-weight:600;color:#f1f5f9;margin-bottom:16px;">📊 Worked Example</h3><p style="color:#cbd5e1;line-height:1.7">100 km = 62.14 miles = 109,361 yards. 1 kg = 2.205 lb = 35.27 oz. 100°C = 212°F = 373.15 K. 1 litre = 1.76 UK pints = 2.11 US pints.</p>
       </div>
 
       <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 16px;">Common Use Cases</h3>
@@ -381,7 +411,7 @@ convert();
         <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Checking international product specifications in familiar units</li>
         <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Converting temperatures for cooking, weather, or science</li>
         <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Converting weight for shipping parcels internationally</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Converting data storage units (MB, GB, TB) for technology purchases</li>
+        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Converting room and land areas</li>
       </ul>
 
       <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 24px;">Frequently Asked Questions</h3>
